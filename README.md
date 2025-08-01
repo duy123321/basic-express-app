@@ -1,4 +1,6 @@
-# basic-express-app
+# Basic Express App
+
+Basic template/sandbox for an express backend
 
 To install dependencies:
 
